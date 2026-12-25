@@ -50,4 +50,4 @@ React, React Router, Tailwind CSS and Vite.
 
 ## Author
 
-Muhammad Sofiyuddin, Coding.bn 4
+Muhammad Sofiyuddin, Coding.bn 
